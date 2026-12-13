@@ -4,6 +4,8 @@ A SketchUp extension for drawing the **hook-up wiring on a perfboard (THT / THD)
 
 You already have the board and the components modelled. PerfWire lets you click from mark to mark, or "drive" a wire with the keyboard like a game character (one hole forward, turn, go over another wire, down through a via), and it builds the wire as a real round tube. It also keeps a cut list, so you know how long each piece of wire has to be.
 
+![PerfWire example](docs/images/example.png)
+
 > **Status:** a personal project, version 0.5.1. Developed and used with SketchUp 2024 on Windows. Other versions and macOS are untested. Expect rough edges, and please report them.
 
 ## Features
@@ -105,6 +107,8 @@ With **Auto hop** on (the default), a segment that crosses another PerfWire wire
 | Extra length per end | real mm, added to each end in the cut list | 5 |
 | Round sides | number of sides of the round tube, 6 to 24 | 12 |
 | Hole pitch | real mm, used by the drive keys | 2.54 |
+
+![PerfWire settings](docs/images/settings.png)
 
 ## Menu and toolbar
 
