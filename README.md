@@ -165,3 +165,7 @@ src/
 ## License
 
 See the [LICENSE](LICENSE) file.
+
+---
+
+*Built with the help of Claude (Anthropic)*
